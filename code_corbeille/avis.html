@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page des Avis - Lebonplan</title>
+    <link rel="stylesheet" href ="./assets/style.css">
+</head>
+<body>
+    <header>
+        
+        <div class="text-center">
+            <img src="./images/logo-lbp-header.png" alt="Logo du site" class="image">
+        </div>
+        <nav class="navbar">
+            <a href="index.html">Accueil</a>&nbsp;| &nbsp;<a href="a-propos.html">A propos</a>&nbsp;| &nbsp;<a href="inscription.html">Inscription</a>&nbsp;| &nbsp;<a href="connexion.html">Connexion</a>&nbsp;| &nbsp;Avis&nbsp;| &nbsp;<a href="contact.html">Contact</a>
+        </nav>            
+    </header>
+    <main>
+        <h1 class="text-center">Votre avis nous intéresse</h1>
+        <h2>Description</h2>
+        <form method="post">
+            <label class="name" for="name">Nom*:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            <label class="name" for="firstname">Prénom*:</label><br>
+            <input type="text" id="firstname" name="firstname" required><br><br>
+            <label class="name" for="email">Courriel*:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            <label class="name" for="object">Objet de la demande:</label>
+            <select id="object" name="object" required>
+                <option value="bought">Produit acheté</option>
+                <option value="service_comm">Service commercial</option>
+                <option value="service_tech">Service technique</option>
+                <option value="other">Autre</option>
+
+            </select><br><br>
+            <label class="name">Catégories concernées:</label><br>
+            <input type="checkbox"id="immobilier" name="immobilier">Immobilier<br>
+            <input type="checkbox" id="vehicules" name="vehicules">Véhicules<br>
+            <input type="checkbox" id="vetements" name="vetements">Vêtements<br>
+            <input type="checkbox" id="multimedia" name="multimedia">Multimédia<br>
+            <input type="checkbox" id="maison" name="maison">Maison<br>
+            <input type="checkbox" id="loisirs" name="loisirs">Loisirs<br>
+            <input type="checkbox" id="services" name="services">Services<br><br>
+            <label class="name" for="file">Ajouter un fichier :</label><br>
+            <input type="file" accept="image/jpeg, image/png" id="file" name="file"><br><br>
+            <label class="name">Je suis satisfait:</label>
+            <input type="radio" name="satisfaction" value="yes" checked="checked">Oui</input>
+            <input type="radio" name="satisfaction" value="no" cheked="checked" >Non</input><br><br>
+            <label class="name" for="comments">Commentaires:</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="50" required></textarea><br><br>
+            <button type="submit">Envoyer</button>
+            <button type="reset">Effacer</button>
+        </form>
+    </main>
+</body>    
+</html>
+    <footer>
+        <br>
+        
+        <center><p>&copy; 2024 - tous droits réservés</p></center>
+    </footer>
